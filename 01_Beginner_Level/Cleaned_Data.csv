@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Region,Category,Sub_Category,Product_Name,Quantity,Sales,Discount,Profit,Month,Profit_Margin,Discount_Flag
+ORD-1001,2026-01-05,North,Technology,Phones,Samsung Galaxy M34,2,"₹34,000",5.0%,"₹5,100",2026-01,15.0%,Normal
+ORD-1002,2026-01-12,West,Furniture,Chairs,Ergonomic Office Chair,3,"₹24,000",10.0%,"₹2,400",2026-01,10.0%,Normal
+ORD-1003,2026-01-20,South,Office Supplies,Paper,A4 Copier Paper Box,10,"₹5,000",0.0%,"₹1,500",2026-01,30.0%,Normal
+ORD-1004,2026-02-03,North,Furniture,Tables,Wooden Conference Table,1,"₹28,000",30.0%,"-₹4,200",2026-02,-15.0%,High Discount
+ORD-1005,2026-02-14,East,Technology,Accessories,Wireless Keyboard & Mouse,5,"₹10,000",5.0%,"₹2,500",2026-02,25.0%,Normal
+ORD-1006,2026-02-22,South,Technology,Laptops,HP Pavilion 15,1,"₹58,000",10.0%,"₹6,960",2026-02,12.0%,Normal
+ORD-1007,2026-03-04,West,Office Supplies,Binders,Heavy Duty Ring Binders,15,"₹4,500",0.0%,"₹1,350",2026-03,30.0%,Normal
+ORD-1008,2026-03-11,North,Technology,Accessories,USB-C Hub Adapter,4,"₹8,000",5.0%,"₹2,000",2026-03,25.0%,Normal
+ORD-1009,2026-03-19,East,Furniture,Chairs,Mesh Task Chair,2,"₹14,000",15.0%,₹700,2026-03,5.0%,Normal
+ORD-1010,2026-03-27,South,Office Supplies,Storage,Plastic File Organizers,8,"₹6,400",5.0%,"₹1,600",2026-03,25.0%,Normal
+ORD-1011,2026-04-06,North,Technology,Laptops,Dell Inspiron 14,1,"₹54,000",8.0%,"₹7,560",2026-04,14.0%,Normal
+ORD-1012,2026-04-15,West,Furniture,Tables,Compact Study Desk,2,"₹22,000",25.0%,"-₹2,200",2026-04,-10.0%,High Discount
+ORD-1013,2026-04-21,East,Office Supplies,Paper,Thermal Receipt Rolls,20,"₹6,000",0.0%,"₹1,800",2026-04,30.0%,Normal
+ORD-1014,2026-05-02,South,Technology,Phones,OnePlus Nord CE4,2,"₹46,000",5.0%,"₹6,900",2026-05,15.0%,Normal
+ORD-1015,2026-05-10,North,Office Supplies,Storage,Steel Drawer Cabinet,2,"₹12,000",10.0%,"₹1,800",2026-05,15.0%,Normal
+ORD-1016,2026-05-18,West,Technology,Accessories,Bluetooth Speaker,3,"₹9,000",10.0%,"₹1,800",2026-05,20.0%,Normal
+ORD-1017,2026-05-29,East,Furniture,Tables,Executive Office Desk,1,"₹32,000",35.0%,"-₹5,120",2026-05,-16.0%,High Discount
+ORD-1018,2026-06-05,South,Technology,Laptops,MacBook Air M1,1,"₹72,000",5.0%,"₹10,800",2026-06,15.0%,Normal
+ORD-1019,2026-06-14,North,Furniture,Chairs,Visitor Armchair,4,"₹18,000",10.0%,"₹1,800",2026-06,10.0%,Normal
+ORD-1020,2026-06-25,West,Office Supplies,Binders,Document Folders Pack,12,"₹3,600",0.0%,"₹1,080",2026-06,30.0%,Normal
