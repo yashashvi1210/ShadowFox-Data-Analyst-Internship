@@ -5,8 +5,6 @@ This repository contains my completed projects and deliverables for the **Shadow
 ## 📂 Repository Structure
 
 - **`01_Beginner_Level/`** — Regional Retail Sales & Profitability Dashboard (Google Sheets)
-- **`02_Intermediate_Level/`** — *(Upcoming)*
-- **`03_Advanced_Level/`** — *(Upcoming)*
 
 ---
 
@@ -32,4 +30,4 @@ This repository contains my completed projects and deliverables for the **Shadow
 ---
 
 ### 🎥 Project Explanation Video
-- **Google Drive Link:** *[Paste your 3–5 minute self-recorded video Drive link here]*
+- **Google Drive Link:** (https://drive.google.com/drive/folders/19Lzre9BcCFGlSmV4ffLe67pWXmAt6woj)
